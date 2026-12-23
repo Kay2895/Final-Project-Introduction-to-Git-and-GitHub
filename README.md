@@ -1,16 +1,13 @@
-# Final-Project-Introduction-to-Git-and-GitHub
-# Description
-Final project for Introduction to Git and GitHub
-This repository contains my final project for the Introduction to Git and GitHub course.
-The purpose of this project is to demonstrate my understanding of Git and GitHub through practical exercises involving repository management, version control, branching, merging, and collaboration.
-# Project Objectives
-Understand Git and GitHub fundamentals.
+# This is the README.md file for the **github-final-project**
 
-Practice creating and managing repositories.
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
-Learn branching, merging, and reverting changes.
-
-Collaborate using GitHub features.
+Input:
+   p, principal amount
+   t, time period in years
+   r, annual rate of interest
+Output
+   simple interest = p*t*r/100
 # Author
 Kay2895
 
