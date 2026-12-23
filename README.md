@@ -1,4 +1,4 @@
-# Final-Project-Introduction-to-Git-and-GitHub-Copy
+# Final-Project-Introduction-to-Git-and-GitHub
 # Description
 Final project for Introduction to Git and GitHub
 This repository contains my final project for the Introduction to Git and GitHub course.
